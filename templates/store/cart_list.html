@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block title %}Корзины{% endblock %}
+{% block header %}Список корзин{% endblock %}
+
+{% block content %}
+    <div class="carts">
+        {% for cart in carts %}
+            {% include 'partials/cart_card.html' with cart=cart %}
+        {% empty %}
+            <div class="empty">Корзин пока нет. Добавьте их через админку.</div>
+        {% endfor %}
+    </div>
+{% endblock %}

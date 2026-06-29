@@ -1,0 +1,31 @@
+{% load store_extras %}
+<article class="cart{% if not cart.is_active %} inactive{% endif %}">
+    <div class="cart-head">
+        <div>
+            <h2>Корзина #{{ cart.id }}</h2>
+            <div class="customer">{{ cart.customer.name }} · {{ cart.customer.email }}</div>
+        </div>
+        <div class="badges">
+            {% if not cart.is_active %}<span class="inactive-tag">Неактивна</span>{% endif %}
+            <span class="status {{ cart.status }}">{{ cart.get_status_display }}</span>
+        </div>
+    </div>
+
+    {% if cart.items.all %}
+        <ul class="products">
+            {% for item in cart.items.all %}
+                <li>{{ item.product.name }}<span class="p-price">{{ item.product.price|ruble }} × {{ item.quantity }} = {{ item.subtotal|ruble }}</span></li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <div class="empty-products">Корзина пуста</div>
+    {% endif %}
+
+    <div class="cart-foot">
+        <span class="meta">
+            Создана {{ cart.created_at|date:"d.m.Y H:i" }}
+            · <span class="count-badge">{{ cart.total_quantity }} {{ cart.total_quantity|pluralize_ru:"шт.,шт.,шт." }}</span>
+        </span>
+        <span class="total">Итого: {{ cart.total_price|ruble }}</span>
+    </div>
+</article>

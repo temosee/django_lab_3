@@ -1,0 +1,213 @@
+[
+{
+  "model": "store.customer",
+  "pk": 2,
+  "fields": {
+    "name": "Анна Орлова",
+    "email": "anna@example.com",
+    "phone": "+7 900 123-45-67",
+    "created_at": "2026-06-24T08:43:48.837Z"
+  }
+},
+{
+  "model": "store.customer",
+  "pk": 3,
+  "fields": {
+    "name": "Олег Петров",
+    "email": "oleg@example.com",
+    "phone": "+7 911 555-22-33",
+    "created_at": "2026-06-24T08:43:48.846Z"
+  }
+},
+{
+  "model": "store.customer",
+  "pk": 4,
+  "fields": {
+    "name": "Марина Лебедева",
+    "email": "marina@example.com",
+    "phone": "",
+    "created_at": "2026-06-24T08:43:48.853Z"
+  }
+},
+{
+  "model": "store.product",
+  "pk": 3,
+  "fields": {
+    "name": "Молоко 2.5%",
+    "price": "89.00",
+    "description": "1 литр",
+    "in_stock": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 4,
+  "fields": {
+    "name": "Хлеб бородинский",
+    "price": "55.00",
+    "description": "",
+    "in_stock": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 5,
+  "fields": {
+    "name": "Кофе в зёрнах",
+    "price": "1290.00",
+    "description": "1 кг, арабика",
+    "in_stock": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 6,
+  "fields": {
+    "name": "Шоколад горький",
+    "price": "180.00",
+    "description": "",
+    "in_stock": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 7,
+  "fields": {
+    "name": "Чай зелёный",
+    "price": "320.00",
+    "description": "",
+    "in_stock": true
+  }
+},
+{
+  "model": "store.product",
+  "pk": 8,
+  "fields": {
+    "name": "Вода минеральная",
+    "price": "45.00",
+    "description": "",
+    "in_stock": false
+  }
+},
+{
+  "model": "store.product",
+  "pk": 9,
+  "fields": {
+    "name": "макароны",
+    "price": "123.00",
+    "description": "",
+    "in_stock": true
+  }
+},
+{
+  "model": "store.cart",
+  "pk": 3,
+  "fields": {
+    "customer": 2,
+    "status": "paid",
+    "is_active": true,
+    "created_at": "2026-06-24T08:43:48.910Z"
+  }
+},
+{
+  "model": "store.cart",
+  "pk": 4,
+  "fields": {
+    "customer": 3,
+    "status": "new",
+    "is_active": true,
+    "created_at": "2026-06-24T08:43:48.943Z"
+  }
+},
+{
+  "model": "store.cart",
+  "pk": 5,
+  "fields": {
+    "customer": 3,
+    "status": "paid",
+    "is_active": false,
+    "created_at": "2026-06-24T08:43:48.970Z"
+  }
+},
+{
+  "model": "store.cartitem",
+  "pk": 4,
+  "fields": {
+    "cart": 3,
+    "product": 3,
+    "quantity": 2
+  }
+},
+{
+  "model": "store.cartitem",
+  "pk": 5,
+  "fields": {
+    "cart": 3,
+    "product": 4,
+    "quantity": 1
+  }
+},
+{
+  "model": "store.cartitem",
+  "pk": 6,
+  "fields": {
+    "cart": 3,
+    "product": 5,
+    "quantity": 1
+  }
+},
+{
+  "model": "store.cartitem",
+  "pk": 7,
+  "fields": {
+    "cart": 4,
+    "product": 6,
+    "quantity": 3
+  }
+},
+{
+  "model": "store.cartitem",
+  "pk": 8,
+  "fields": {
+    "cart": 4,
+    "product": 7,
+    "quantity": 1
+  }
+},
+{
+  "model": "store.cartitem",
+  "pk": 9,
+  "fields": {
+    "cart": 5,
+    "product": 5,
+    "quantity": 2
+  }
+},
+{
+  "model": "store.cartitem",
+  "pk": 10,
+  "fields": {
+    "cart": 5,
+    "product": 6,
+    "quantity": 5
+  }
+},
+{
+  "model": "store.cartitem",
+  "pk": 11,
+  "fields": {
+    "cart": 3,
+    "product": 6,
+    "quantity": 3
+  }
+},
+{
+  "model": "store.cartitem",
+  "pk": 12,
+  "fields": {
+    "cart": 5,
+    "product": 9,
+    "quantity": 1
+  }
+}
+]
